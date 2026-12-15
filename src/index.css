@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-page font-sans text-black antialiased; }
+  :focus-visible { outline: 2px solid #007CB0; outline-offset: 2px; }
+}
+
+@layer components {
+  /* Outlined blue button used across the design (OPEN, NUDGE, REVIEW & CLOSE…) */
+  .btn-outline {
+    @apply inline-flex h-6 items-center justify-center rounded-[2px] border border-blue-a px-2
+           text-btn font-semibold uppercase text-blue-a transition-colors duration-150
+           hover:bg-blue-a hover:text-white active:bg-[#005f87] disabled:cursor-default
+           disabled:border-gray-2 disabled:bg-transparent disabled:text-gray-6;
+  }
+  /* Figma neutral small button (SNOOZE): Cool Gray 6 border, black label */
+  .btn-neutral {
+    @apply inline-flex h-6 items-center justify-center rounded-[2px] border border-gray-6 px-2
+           text-btn font-semibold uppercase text-black transition-colors duration-150
+           hover:bg-outline-hover active:bg-gray-2 disabled:cursor-default disabled:border-gray-2
+           disabled:bg-transparent disabled:text-gray-6;
+  }
+  .panel { @apply rounded-lg border border-gray-2 bg-white; }
+  .panel-header { @apply flex h-12 items-center gap-2.5 border-b border-gray-2 px-4 text-subtitle font-semibold; }
+  .row { @apply flex h-14 items-center gap-4 border-b border-gray-2 px-4 py-2 transition-colors duration-150; }
+  .row-interactive { @apply cursor-pointer hover:bg-gray-bg focus-visible:bg-gray-bg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

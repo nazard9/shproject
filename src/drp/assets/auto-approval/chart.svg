@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="input" clip-path="url(#clip0_0_66)">
+<circle id="State" opacity="0" cx="12" cy="12" r="12" fill="white"/>
+<g id="24px / Charts &#38; Graphs / Line Graph, Data, Analytics, Trend, Progress">
+<path id="Shape" d="M5.5 6C5.76667 6 5.95432 6.15802 5.99273 6.40384L6 6.5V17H20.5C20.8 17 21 17.2 21 17.5C21 17.7667 20.842 17.9543 20.5962 17.9927L20.5 18H5.5C5.23333 18 5.04568 17.842 5.00727 17.5962L5 17.5V6.5C5 6.2 5.2 6 5.5 6ZM15.5 11.7929L20.1464 7.14645C20.3417 6.95118 20.6583 6.95118 20.8536 7.14645C21.0271 7.32001 21.0464 7.58944 20.9114 7.78431L20.8536 7.85355L15.8536 12.8536C15.68 13.0271 15.4106 13.0464 15.2157 12.9114L15.1464 12.8536L12.5 10.2071L8.85355 13.8536C8.65829 14.0488 8.34171 14.0488 8.14645 13.8536C7.97288 13.68 7.9536 13.4106 8.08859 13.2157L8.14645 13.1464L12.1464 9.14645C12.32 8.97288 12.5894 8.9536 12.7843 9.08859L12.8536 9.14645L15.5 11.7929Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_66">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

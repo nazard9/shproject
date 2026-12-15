@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.tsbuildinfo
+dist-html
+solution-hub.html
+# internal notes, not for the repo
+HANDOFF.md
+docs-role-rules.md

@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon sort">
+<g id="Shape">
+<path d="M1.5 12.5C1.5 12.2239 1.72386 12 2 12H14C14.2761 12 14.5 12.2239 14.5 12.5C14.5 12.7761 14.2761 13 14 13H2C1.72386 13 1.5 12.7761 1.5 12.5Z" fill-rule="evenodd" clip-rule="evenodd" fill="#75787B"/>
+<path d="M4.5 8.5C4.5 8.22386 4.72386 8 5 8H11C11.2761 8 11.5 8.22386 11.5 8.5C11.5 8.77614 11.2761 9 11 9H5C4.72386 9 4.5 8.77614 4.5 8.5Z" fill-rule="evenodd" clip-rule="evenodd" fill="#75787B"/>
+<path d="M6.5 4.5C6.5 4.22386 6.72386 4 7 4H9C9.27614 4 9.5 4.22386 9.5 4.5C9.5 4.77614 9.27614 5 9 5H7C6.72386 5 6.5 4.77614 6.5 4.5Z" fill-rule="evenodd" clip-rule="evenodd" fill="#75787B"/>
+</g>
+</g>
+</svg>

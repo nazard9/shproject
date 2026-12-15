@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon button" clip-path="url(#clip0_0_126)">
+<circle id="State" opacity="0" cx="12" cy="12" r="16" fill="white"/>
+<g id="24px / Info &#38; Warning / Information 3, Circled, About, Details, Guide, More, Tips, Hint, Instruction, Help">
+<path id="Shape" d="M12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4ZM12 5C8.13401 5 5 8.13401 5 12C5 15.866 8.13401 19 12 19C15.866 19 19 15.866 19 12C19 8.13401 15.866 5 12 5ZM13 10V15H15V16H10V15H12V11H10V10H13ZM12 7C12.5523 7 13 7.44772 13 8C13 8.55228 12.5523 9 12 9C11.4477 9 11 8.55228 11 8C11 7.44772 11.4477 7 12 7Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_126">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
